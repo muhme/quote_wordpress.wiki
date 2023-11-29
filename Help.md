@@ -16,9 +16,11 @@ You can use insert a random quote by using th shortcut [zitat_service] e.g. as a
 
 ![shortcode](https://github.com/muhme/quote_wordpress/assets/25269712/297a4f46-93c3-426f-bab3-419f51d53ad4)
 
+The language for the quotes is taken from the frontend. If the language is not supported, English is used.
+
 ## Styling
 
-The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for the author and source. The following example removes the standard link decoration (underline), sets the quote in black font and larger than normal. The source (whether with or without a link) is then displayed in grey. Overall we have a lightgray background and 1 pixel rounded border:
+The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for the author and source. The following example removes the standard link decoration (underline), sets the quote in black font. The source (whether with or without a link) is then displayed in gray. Overall we have a lightgray background and 1 pixel rounded border:
 
 ![styled](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
 
@@ -45,7 +47,7 @@ div.quote div.source, div.quote div.source a {
 
 ## Limitations
 
-This is the first version. Limiting the selection of citations from a category, from an author or by an entering user is not yet possible. It will be implemented soon.
+This is the first version. Limiting the selection of quotations from a category, from an author or by an entering user is not yet possible. It will be implemented soon.
 
 ## Tickets
 
