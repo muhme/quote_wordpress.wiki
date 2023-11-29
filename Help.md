@@ -1,0 +1,52 @@
+# WordPress Plugin "Zitat Service" 🇬🇧
+
+The WordPress plugin displays a random quote from the collection of the user community [www.zitat-service.de/en/](https://www.zitat-service.de/en/). The selection of quotes comes from the five languages Deutsch 🇩🇪, English 🇬🇧, Español 🇪🇸, 日本語 🇯🇵 and Українська 🇺🇦. We have been online since 2007, free of charge and without advertisements.
+
+## Installation
+
+* Download the plugin zip file from folder [dist](../dist)
+* Upload the plugin zip file by using WordPress backend | Add Plugins | Upload Plugin
+* Install and activate the plugin `Zitat Service`
+
+![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/ef57853c-4a60-47fd-8683-3561c5eb92b9)
+
+## Usage
+
+You can use insert a random quote by using th shortcut [zitat_service] e.g. as added block in a post:
+
+![shortcode](https://github.com/muhme/quote_wordpress/assets/25269712/297a4f46-93c3-426f-bab3-419f51d53ad4)
+
+## Styling
+
+The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for the author and source. The following example removes the standard link decoration (underline), sets the quote in black font and larger than normal. The source (whether with or without a link) is then displayed in grey. Overall we have a lightgray background and 1 pixel rounded border:
+
+![styled](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
+
+To do this, in the WordPress backend: Appearance | Editor | 🔍 | type CSS | Customize CSS
+
+Add and save the following lines:
+
+```CSS
+div.quote {
+  border: 1px solid black;
+  border-radius: 1em;
+  padding: 1em;
+  background: #eee;
+  text-align: justify;
+}
+div.quote * a {
+  text-decoration: none;
+  color: black;
+}
+div.quote div.source, div.quote div.source a {
+  color: gray;
+}
+```
+
+## Limitations
+
+This is the first version. Limiting the selection of citations from a category, from an author or by an entering user is not yet possible. It will be implemented soon.
+
+## Tickets
+
+Is there a bug or is an improvement needed? Please create a GitHub [Issue](https://github.com/muhme/quote_wordpress/issues). 👍
