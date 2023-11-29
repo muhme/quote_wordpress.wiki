@@ -4,7 +4,7 @@ The WordPress plugin displays a random quote from the collection of the user com
 
 ## Installation
 
-* Download the plugin zip file from folder [dist](../dist)
+* Download the plugin zip file from folder [dist](https://github.com/muhme/quote_wordpress/tree/main/dist)
 * Upload the plugin zip file by using WordPress backend | Add Plugins | Upload Plugin
 * Install and activate the plugin `Zitat Service`
 
