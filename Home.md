@@ -5,14 +5,14 @@ The WordPress plugin displays a random quote from the collection of the user com
 ## Installation
 
 * Download the plugin zip file from folder [dist](https://github.com/muhme/quote_wordpress/tree/main/dist)
-* Upload the plugin zip file by using WordPress backend | Add Plugins | Upload Plugin
+* Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
 * Install and activate the plugin `Zitat Service`
 
 ![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/ef57853c-4a60-47fd-8683-3561c5eb92b9)
 
 ## Usage
 
-You can use insert a random quote by using th shortcut [zitat_service] e.g. as added block in a post:
+You can insert a random quote in a post by using the shortcut block and type `[zitat_service]`:
 
 ![shortcode](https://github.com/muhme/quote_wordpress/assets/25269712/297a4f46-93c3-426f-bab3-419f51d53ad4)
 
@@ -24,7 +24,7 @@ The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV el
 
 ![styled](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
 
-To do this, in the WordPress backend: Appearance | Editor | 🔍 | type CSS | Customize CSS
+To do this, in the WordPress backend: `Appearance` | `Editor` | `🔍` | type `CSS` | and choose `Customize CSS`
 
 Add and save the following lines:
 
