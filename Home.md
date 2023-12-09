@@ -1,4 +1,4 @@
-# WordPress Plugin "Zitat Service" 🇬🇧
+# WordPress Plugin zitat-service, version 1.1.0 🇬🇧
 
 The WordPress plugin displays a random quote from the collection of the user community [www.zitat-service.de/en/](https://www.zitat-service.de/en/). The selection of quotes comes from the five languages Deutsch 🇩🇪, English 🇬🇧, Español 🇪🇸, 日本語 🇯🇵 and Українська 🇺🇦. We have been online since 2007, free of charge and without advertisements.
 
@@ -8,7 +8,7 @@ The WordPress plugin displays a random quote from the collection of the user com
 * Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
 * Install and activate the plugin `Zitat Service`
 
-![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/ef57853c-4a60-47fd-8683-3561c5eb92b9)
+![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/90528de6-bc90-43e8-8e82-6e3ad743f17f)
 
 ## Usage
 
@@ -16,7 +16,9 @@ You can insert a random quote in a post by using the shortcut block and type `[z
 
 ![shortcode](https://github.com/muhme/quote_wordpress/assets/25269712/297a4f46-93c3-426f-bab3-419f51d53ad4)
 
-The language for the quotes is taken from the frontend. If the language is not supported, English is used.
+The language for the quotes is taken from the frontend user locale. If no user is logged in, the site language is used. If the language is not supported, English is used.
+
+You can explicit set the language with attribute parameter. E.g. to see quotes in German language use `[zitat_service language="de"]`. Available are: `"de"` – Deutsch 🇩🇪, `"en"` – English 🇬🇧, `"es"` – Español  🇪🇸, `"ja"` – 日本語 🇯🇵 and `"uk"` – Українська 🇺🇦.
 
 ## Styling
 
@@ -47,7 +49,7 @@ div.quote div.source, div.quote div.source a {
 
 ## Limitations
 
-This is the first version. Limiting the selection of quotations from a category, from an author or by an entering user is not yet possible. It will be implemented soon.
+This is an early version. Limiting the selection of quotations from a category, from an author or by an entering user is not yet possible. It will be implemented soon.
 
 ## Tickets
 
