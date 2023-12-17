@@ -12,7 +12,7 @@ The WordPress plugin displays a random quote from the collection of the user com
 
 ## Usage
 
-You can insert a random quote in a post by `+ add block`, using `[/] Shortcode` and type `[zitat_service]`:
+You can insert a random quote into a post, page or your other website elements as the footer by using `+ add block`, using `[/] Shortcode` and type `[zitat_service]`:
 
 ![shortcode](https://github.com/muhme/quote_wordpress/assets/25269712/297a4f46-93c3-426f-bab3-419f51d53ad4)
 
