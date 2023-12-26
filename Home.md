@@ -1,10 +1,10 @@
-# WordPress Plugin zitat-service, version 1.1.0 🇬🇧
+# WordPress Plugin zitat-service, version 1.2.0 🇬🇧
 
 The WordPress plugin displays a random quote from the collection of the user community [www.zitat-service.de/en/](https://www.zitat-service.de/en/). The selection of quotes comes from the five languages Deutsch 🇩🇪, English 🇬🇧, Español 🇪🇸, 日本語 🇯🇵 and Українська 🇺🇦. We have been online since 2007, free of charge and without advertising.
 
 ## Installation
 
-* Download the plugin zip file from folder [dist](https://github.com/muhme/quote_wordpress/tree/main/dist)
+* Download the plugin zip file from https://github.com/muhme/quote_wordpress/raw/main/dist/zitat_service_widget_1.2.0.zip
 * Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
 * Install and activate the plugin `Zitat Service`
 
