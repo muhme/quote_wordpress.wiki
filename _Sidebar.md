@@ -1,0 +1,5 @@
+* [&#127465;&#127466; Hilfe](https://github.com/muhme/quote_wordpress/wiki/Hilfe)
+* [&#127468;&#127463; Help](https://github.com/muhme/quote_wordpress/wiki)
+* [&#127466;&#127480; Ayuda](https://github.com/muhme/quote_wordpress/wiki/Ayuda)
+* [&#127471;&#127477; ヘルプ](https://github.com/muhme/quote_wordpress/wiki/%E3%83%98%E3%83%AB%E3%83%97)
+* [&#127482;&#127462; Допомога](https://github.com/muhme/quote_wordpress/wiki/%D0%94%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0) 
