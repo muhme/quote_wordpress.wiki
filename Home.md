@@ -26,19 +26,15 @@ You can configure the selection of quotes according to language, category, autho
 
 ## Styling
 
-You can style the quote in many diffent ways.
-
-### Styling with the block editor functions
-
-You can use the standard block editor capabilities for styling as with color, font size and margins. The following example is using GB backgound color RGB `AAFF0033` and padding `1`:
+You can style the quote in many diffent ways. First can use the standard block editor capabilities for styling as with color, font size and margins. The following example is using GB backgound color RGB `AAFF0033` and padding `1`:
 
 ![sample1](https://github.com/muhme/quote_wordpress/assets/25269712/58f5d31d-1c3a-49ec-b763-fc4708c77f0d)
 
-However, you can also use the standard "Quote" widget, which is intended for adding a quote manually. Inside the `Quote`widget you can add a `Zitat-Service Random Quote` widget to pick a fortune quote. With the `Twenty Twenty-Four` theme the `Quote` widget uses italic font and rounded corners. The following sample is additional setting background color RGB `00FFFF33` and `Align text center`:
+Second you can also use the standard "Quote" widget, which is intended for adding a quote manually. Inside the `Quote`widget you can add a `Zitat-Service Random Quote` widget to pick a fortune quote. With the `Twenty Twenty-Four` theme the `Quote` widget uses italic font and rounded corners. The following sample is additional setting background color RGB `00FFFF33` and `Align text center`:
 
 ![sample2](https://github.com/muhme/quote_wordpress/assets/25269712/92a4e955-1d20-4652-8738-c14f4c241c71)
 
-One more possibility is to style using Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for author and source. In the following example, the standard decoration of the link (blue and underlined) is removed and the quote is displayed in black. The source (whether with or without a link) is then displayed in gray. Overall we have a lightgray background and 1 pixel rounded border:
+Third use Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for author and source. In the following example, the standard decoration of the link (blue and underlined) is removed and the quote is displayed in black. The source (whether with or without a link) is then displayed in gray. Overall we have a lightgray background and 1 pixel rounded border:
 
 ![styled](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
 
