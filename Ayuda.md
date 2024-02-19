@@ -5,4 +5,11 @@ El plugin de WordPress `Zitat-Service Random Quote` muestra una cita aleatoria d
 > [!NOTE]
 > Existe un sitio demo WordPress 6.4 para el plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/es/)
 
+## Instalación
+
+La revisión del complemento aún no se ha completado y por lo tanto todavía no está disponible en el Directorio de Complementos de WordPress, pero puede descargarlo e instalarlo desde el archivo:
+* Descargue el archivo zip del complemento desde https://github.com/muhme/quote_wordpress/releases/download/1.3.0/zitat-service-random-quote.zip
+* Suba el archivo zip del complemento usando el backend de WordPress | `Agregar complementos` | `Subir complemento`
+* Instale y active el complemento `Zitat-Service Random Quote`
+
 ![output](https://github.com/muhme/quote_wordpress/assets/25269712/709be2ba-50b0-4835-9d8c-01c47ad0c36b)
