@@ -13,3 +13,9 @@ La revisión del complemento aún no se ha completado y por lo tanto todavía no
 * Instale y active el complemento `Zitat-Service Random Quote`
 
 ![output](https://github.com/muhme/quote_wordpress/assets/25269712/709be2ba-50b0-4835-9d8c-01c47ad0c36b)
+
+## Utilización
+
+Puede añadir una cita aleatoria en una entrada, página u otros elementos de su sitio web utilizando el bloque `Cita Aleatoria`:
+
+![add_es](https://github.com/muhme/quote_wordpress/assets/25269712/0a5e1292-f318-461e-8cd2-5a4761a7d438)
