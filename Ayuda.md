@@ -19,3 +19,9 @@ La revisión del complemento aún no se ha completado y por lo tanto todavía no
 Puede añadir una cita aleatoria en una entrada, página u otros elementos de su sitio web utilizando el bloque `Cita Aleatoria`:
 
 ![add_es](https://github.com/muhme/quote_wordpress/assets/25269712/0a5e1292-f318-461e-8cd2-5a4761a7d438)
+
+Puede configurar la selección de citas según el idioma, la categoría, el autor de la cita y el usuario que ingresó la cita. Un asterisco `*` representa todas las opciones disponibles. En la selección de idioma, también es posible elegir la opción `Frontend`, lo que significa que se tomará la configuración de idioma del usuario de WordPress. Si el idioma del usuario no está soportado, se cambiará automáticamente al inglés. En el siguiente ejemplo se seleccionan citas en el idioma español:
+
+<img width="750" alt="select_es" src="https://github.com/muhme/quote_wordpress/assets/25269712/e04e38c2-bdeb-470e-babf-a66c9ae74f23">
+
+
