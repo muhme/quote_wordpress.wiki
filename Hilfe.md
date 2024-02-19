@@ -13,4 +13,5 @@ Die Überprüfung des Plugins ist noch nicht abgeschlossen und es ist daher noch
 * Laden Sie die Plugin-Zip-Datei über das WordPress-Backend hoch | `Neues Plugins hinzufügen` | `Plugin hochladen`
 * Installieren und aktivieren Sie das Plugin `Zitat-Service Random Quote`
 
-![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/b7c12601-57b8-420d-b103-125bdf5e9f92)
+![plugin.de](https://github.com/muhme/quote_wordpress/assets/25269712/88099f48-738c-4157-8431-5d2d0b41e80a)
+
