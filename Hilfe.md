@@ -5,7 +5,6 @@ Das WordPress Plugin `Zitat-Service Random Quote` zeigt ein zufälliges Zitat au
 > [!NOTE]
 > Es gibt eine WordPress 6.4 Demo-Seite mit dem Plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/de/)
 
-
 ## Installation
 
 Die Überprüfung des Plugins ist noch nicht abgeschlossen und es ist daher noch nicht im WordPress Plugin-Verzeichnis verfügbar, aber Sie können es als Datei herunterladen und installieren:
@@ -14,5 +13,11 @@ Die Überprüfung des Plugins ist noch nicht abgeschlossen und es ist daher noch
 * Installieren und aktivieren Sie das Plugin `Zitat-Service Random Quote`
 
 ![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/885843d6-93de-4852-b824-efab321a601a)
+
+## Nutzung
+
+Sie können ein zufälliges Zitat in einen Beitrag, eine Seite oder Ihre anderen Website-Elemente einfügen, indem Sie den Block `Zufalls-Zitat` verwenden:
+
+<img width="500" alt="add_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/af7e7c80-591e-4647-9959-3e0727f1a8be">
 
 
