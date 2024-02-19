@@ -4,3 +4,5 @@ El plugin de WordPress `Zitat-Service Random Quote` muestra una cita aleatoria d
 
 > [!NOTE]
 > Existe un sitio demo WordPress 6.4 para el plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/es/)
+
+![output](https://github.com/muhme/quote_wordpress/assets/25269712/709be2ba-50b0-4835-9d8c-01c47ad0c36b)
