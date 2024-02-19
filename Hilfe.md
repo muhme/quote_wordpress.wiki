@@ -20,4 +20,7 @@ Sie können ein zufälliges Zitat in einen Beitrag, eine Seite oder Ihre anderen
 
 <img width="500" alt="add_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/af7e7c80-591e-4647-9959-3e0727f1a8be">
 
+Sie können die Auswahl der Zitate nach Sprache, Kategorie, Autor des Zitats sowie nach dem Benutzer, der das Zitat eingegeben hat, konfigurieren. Ein Sternchen `*` repräsentiert alle verfügbaren Optionen. Bei der Sprachauswahl ist auch die Option `Frontend` möglich, wodurch die Spracheinstellung des WordPress-Benutzers übernommen wird. Sollte die Benutzersprache nicht unterstützt werden, wird automatisch auf Englisch umgestellt. Im folgenden Beispiel werden Zitate aus der Kategorie Blumen in deutscher Sprache ausgewählt:
+
+<img width="750" alt="select_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/7c87f285-0f4f-4d51-b361-f7e6ebdb0d3f">
 
