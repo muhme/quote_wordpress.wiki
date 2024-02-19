@@ -16,7 +16,9 @@ The review of the plugin has not yet been completed and it is therefore not yet 
 
 ## Usage
 
-You can insert a random quote into a post, page or your other website elements as the footer by using the Block `Random Quote`:
+## Usage
+
+You can insert a random quote into a post, page or other elements of your website, such as the footer, by adding a `Random Quote` block:
 
 ![add_en](https://github.com/muhme/quote_wordpress/assets/25269712/fcc9f8db-00f0-47b3-bcc8-9cc859844f70)
 
