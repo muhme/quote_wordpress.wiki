@@ -20,9 +20,9 @@ You can insert a random quote into a post, page or other elements of your websit
 
 ![add_en](https://github.com/muhme/quote_wordpress/assets/25269712/fcc9f8db-00f0-47b3-bcc8-9cc859844f70)
 
-You can configure the selection of quotes according to language, category, author of the quote and user who entered the quote. An asterisk `*` is available for all selections, which means that everything is used. For the languages you can also choose `Fontend`, this means the language is taken from user frontend. If the language is not supported is falls back to English. The following shows quotes from the categoy `Dance` in the English language.
+You can configure the selection of quotes according to language, category, author of the quote and user who entered the quote. An asterisk `*` is available for all selections, which means that everything is used. For the languages you can also choose `Fontend`, this means the language is taken from user frontend. If the language is not supported is falls back to English. The following sample shows quotes from the categoy `Dance` in the English language.
 
-![config](https://github.com/muhme/quote_wordpress/assets/25269712/52152c84-1d09-4a22-a388-9a256566cf78)
+![select](https://github.com/muhme/quote_wordpress/assets/25269712/889a5392-cd81-4d6b-9854-0d304085b735)
 
 ## Styling
 
