@@ -24,4 +24,37 @@ Puede configurar la selección de citas según el idioma, la categoría, el auto
 
 <img width="750" alt="select_es" src="https://github.com/muhme/quote_wordpress/assets/25269712/e04e38c2-bdeb-470e-babf-a66c9ae74f23">
 
+## Estilización
 
+Puedes diseñar la cita de muchas maneras diferentes. En primer lugar, puedes usar las funciones estándar del editor de bloques para estilo, como color, tipografía y dimensiones. El siguiente ejemplo utiliza el color de fondo RGB `AAFF0033` y un espaciado relleno de `1`:
+
+![styling_1](https://github.com/muhme/quote_wordpress/assets/25269712/58f5d31d-1c3a-49ec-b763-fc4708c77f0d)
+
+En segundo lugar, también puedes usar el formato del bloque `Quote` de WordPress. Primero inserta un bloque `Quote` y luego un bloque `Cita Aleatoria` dentro de él. Con el tema `Twenty Twenty-Four`, el bloque `Quote` exterior utiliza texto en cursiva y esquinas redondeadas. El siguiente ejemplo también tiene el color de fondo RGB `00FFFF33` y `Alinear el texto al centro` configurado:
+
+![styling_2](https://github.com/muhme/quote_wordpress/assets/25269712/92a4e955-1d20-4652-8738-c14f4c241c71)
+
+En tercer lugar, puedes usar Hojas de Estilo en Cascada (CSS). El elemento DIV de la clase `quote` encierra toda la cita, por ejemplo, para establecer un margen. Contiene los elementos DIV `quotation` para la cita real y `source` para el autor y la fuente. En el siguiente ejemplo, se elimina la decoración estándar del enlace (azul y subrayado) y la cita se muestra en negro. La fuente (con o sin enlace) se muestra entonces en gris. En general, tenemos un fondo gris claro y un borde de 1 píxel de ancho con esquinas redondeadas:
+
+![styling_3](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
+
+Para hacer esto, en el backend de WordPress: `Apariencia` | `Editor` | `🔍` | escribe `Personalizar CSS` | y elige `CSS Adicional`
+
+Añade y guarda las siguientes líneas:
+
+```CSS
+div.quote {
+  border: 1px solid black;
+  border-radius: 1em;
+  padding: 1em;
+  background: #eee;
+  text-align: justify;
+}
+div.quote * a {
+  text-decoration: none;
+  color: black;
+}
+div.quote div.source, div.quote div.source a {
+  color: gray;
+}
+```
