@@ -74,7 +74,7 @@ Die angezeigten Zitate, zusammen mit ihren jeweiligen Autoren und Quellen, sind 
 
 ***
 
-Wenn das Abrufen des Zitats von [api-zitat-service.de](https://api-zitat-service.de) auf ein Problem hat, wird dieser Fehler angezeigt. Zum Beispiel in der [playground.wordpress.net](https://playground.wordpress.net) Umgebung, wo der PHP-Server-Backend keine Netzwerkverbindungen unterstützt:
+Wenn das Abrufen des Zitats von [api-zitat-service.de](https://api-zitat-service.de) ein Problem hat, wird dieser Fehler angezeigt. Zum Beispiel in der [playground.wordpress.net](https://playground.wordpress.net) Umgebung, wo der PHP-Server-Backend keine Netzwerkverbindungen unterstützt:
 
 ``` 
 Error fetching quote
@@ -99,7 +99,6 @@ Die Parameter werden so kombiniert, dass alle Bedingungen erfüllt sein müssen.
 Error: 404 – No quote found for given parameters: categoryId=151 (Agriculture), authorId=345 (Douglas Adams).
 ```
 
-
 :point_right: Wählen Sie Asterix `*` für `Kategorie`, um Zitate von Douglas Adams anzuzeigen.
 
 ***
@@ -108,5 +107,5 @@ Error: 404 – No quote found for given parameters: categoryId=151 (Agriculture)
 
 ## Tickets
 
-Gibt es einen Bug oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub [Issue](https://github.com/muhme/quote_wordpress/issues). 👍
+Gibt es einen Bug oder den Wunsch nach einer Erweiterung? Bitte erstelle ein GitHub [Issue](https://github.com/muhme/quote_wordpress/issues). 👍
 
