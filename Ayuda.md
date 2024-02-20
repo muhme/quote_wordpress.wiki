@@ -58,3 +58,11 @@ div.quote div.source, div.quote div.source a {
   color: gray;
 }
 ```
+
+## API zitat-service.de
+
+El módulo Joomla recupera todos los datos de [api.zitat-service.de](https://api.zitat-service.de/). Los términos de uso y la declaración de privacidad se pueden encontrar en el [Aviso legal](https://www.zitat-service.de/es/start/contact).
+
+La recuperación de las citas en un sitio web de WordPress se realiza mediante código PHP ejecutándose en el servidor de WordPress. Esto significa que el proceso de recuperar citas no implica ningún seguimiento o registro de datos específicos del usuario en el frontend. En cambio, se lleva a cabo dentro del entorno del servidor, lo que protege la privacidad del usuario y garantiza el cumplimiento de políticas que prohíben el seguimiento de usuarios sin su consentimiento.
+
+Las citas mostradas, junto con sus respectivos autores y fuentes, están vinculadas a sitios web externos como zitat-service.de y Wikipedia para proporcionar a los usuarios un contexto e información adicionales. Todos los enlaces externos solo se activan después de una revisión manual por parte del equipo administrativo de zitat-service.de para evitar el abuso del contenido vinculado.
