@@ -66,3 +66,46 @@ El módulo Joomla recupera todos los datos de [api.zitat-service.de](https://api
 La recuperación de las citas en un sitio web de WordPress se realiza mediante código PHP ejecutándose en el servidor de WordPress. Esto significa que el proceso de recuperar citas no implica ningún seguimiento o registro de datos específicos del usuario en el frontend. En cambio, se lleva a cabo dentro del entorno del servidor, lo que protege la privacidad del usuario y garantiza el cumplimiento de políticas que prohíben el seguimiento de usuarios sin su consentimiento.
 
 Las citas mostradas, junto con sus respectivos autores y fuentes, están vinculadas a sitios web externos como zitat-service.de y Wikipedia para proporcionar a los usuarios un contexto e información adicionales. Todos los enlaces externos solo se activan después de una revisión manual por parte del equipo administrativo de zitat-service.de para evitar el abuso del contenido vinculado.
+
+## Situaciones de Error
+
+<details>
+  <summary>Error fetching quote</summary>
+
+***
+
+Si hay un problema al obtener la cita de [api-zitat-service.de](https://api-zitat-service.de), se muestra este error. Por ejemplo, en el entorno de [playground.wordpress.net](https://playground.wordpress.net) donde el backend del servidor PHP no admite conexiones de red:
+
+```
+Error fetching quote
+```
+
+:point_right: Verifique la conectividad de red en el lado del servidor.
+
+***
+
+</details>
+
+<details>
+  <summary>404 – No quote found for given parameters</summary>
+
+***
+
+Los parámetros se combinan con AND. Si tu combinación resulta en ninguna cita, hay un error.
+
+Los parámetros se combinan de tal manera que todas las condiciones deben cumplirse. Si tu combinación de parámetros no encuentra ninguna cita, se muestra este error. Por ejemplo, no hay citas de Douglas Adams en la categoría Agricultura:
+
+```
+Error: 404 – No quote found for given parameters: categoryId=151 (Agricultura), authorId=345 (Douglas Adams).
+```
+
+:point_right: Elija el asterisco `*` para `Categoría` para mostrar citas de Douglas Adams.
+
+***
+
+</details>
+
+## Tickets
+
+¿Hay un error o se necesita una mejora? Por favor, cree un [Issue](https://github.com/muhme/quote_wordpress/issues) en GitHub. 👍
+
