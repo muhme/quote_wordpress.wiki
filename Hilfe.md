@@ -30,7 +30,7 @@ Sie können das Zitat auf viele verschiedene Arten gestalten. Erstens können Si
 
 ![styling_1](https://github.com/muhme/quote_wordpress/assets/25269712/58f5d31d-1c3a-49ec-b763-fc4708c77f0d)
 
-Zweitens können Sie auch die Formatierungen des WordPress `Zitat`-Blocks verwenden. Fügen Sie zuerst ein `Zitat`-Blocks ein und darin dann einen `Zufalls-Zitat`-Block. Mit dem `Twenty Twenty-Four`-Theme verwendet der äußere `Zitat`-Block kursiven Text und abgerundete Ecken. Das folgende Beispiel hat zusätzlich die Hintergrundfarbe RGB `00FFFF33` und `Text zentrieren` eingestellt:
+Zweitens können Sie auch die Formatierungen des WordPress `Zitat`-Blocks verwenden. Fügen Sie zuerst einen `Zitat`-Block ein und darin dann einen `Zufalls-Zitat`-Block. Mit dem `Twenty Twenty-Four`-Theme verwendet der äußere `Zitat`-Block kursiven Text und abgerundete Ecken. Das folgende Beispiel hat zusätzlich die Hintergrundfarbe RGB `00FFFF33` und `Text zentrieren` eingestellt:
 
 ![styling_2](https://github.com/muhme/quote_wordpress/assets/25269712/92a4e955-1d20-4652-8738-c14f4c241c71)
 
