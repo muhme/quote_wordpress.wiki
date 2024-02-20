@@ -61,7 +61,7 @@ div.quote div.source, div.quote div.source a {
 
 ## API zitat-service.de
 
-The Joomla module fetches all data from [api.zitat-service.de](https://api.zitat-service.de/). Terms of use and privacy statement can be found in the [Imprint](https://www.zitat-service.de/en/start/contact).
+The WordPress plugin fetches all data from [api.zitat-service.de](https://api.zitat-service.de/). Terms of use and privacy statement can be found in the [Imprint](https://www.zitat-service.de/en/start/contact).
 
 Retrieving the quotes in a WordPress website is done by PHP code running on the WordPress server. This means that the process of retrieving quotes does not involve any tracking or recording of user-specific data on the frontend. Instead, it takes place within the server environment, which protects user privacy and ensures compliance with policies that prohibit tracking users without their consent.
 
