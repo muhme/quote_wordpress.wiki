@@ -1,4 +1,4 @@
-# Zitat-Service WordPress Plugin, version 1.3.0 🇬🇧
+# Zitat-Service WordPress Plugin 🇬🇧
 
 The WordPress plugin `Zitat-Service Random Quote` displays a random quote from the collection of the user community [zitat-service.de](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertising.
 
