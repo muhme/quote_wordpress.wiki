@@ -61,7 +61,7 @@ div.quote div.source, div.quote div.source a {
 
 ## API zitat-service.de
 
-Das Joomla-Modul ruft alle Daten von [api.zitat-service.de](https://api.zitat-service.de/) ab. Nutzungsbedingungen und Datenschutzerklärung finden Sie im [Impressum](https://www.zitat-service.de/de/start/contact).
+Das WordPress-Plugin holt alle Daten von der API unter [api.zitat-service.de](https://api.zitat-service.de/) ab. Nutzungsbedingungen und Datenschutzerklärung finden Sie im [Impressum](https://www.zitat-service.de/de/start/contact).
 
 Das Abrufen der Zitate in einer WordPress-Website erfolgt durch PHP-Code, der auf dem WordPress-Server läuft. Dies bedeutet, dass der Prozess des Abrufens von Zitaten keine Verfolgung oder Aufzeichnung von benutzerspezifischen Daten im Frontend beinhaltet. Stattdessen findet er innerhalb der Serverumgebung statt, was die Privatsphäre der Benutzer schützt und die Einhaltung von Richtlinien gewährleistet, die das Verfolgen von Benutzern ohne deren Zustimmung verbieten.
 
