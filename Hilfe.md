@@ -34,7 +34,7 @@ Zweitens können Sie auch die Formatierungen des WordPress `Zitat`-Blocks verwen
 
 ![styling_2](https://github.com/muhme/quote_wordpress/assets/25269712/92a4e955-1d20-4652-8738-c14f4c241c71)
 
-Drittens können Sie Cascading Style Sheets (CSS) verwenden. Das DIV-Element der Klasse `quote` umschließt das gesamte Zitat, wo beispielsweise ein Rand gesetzt werden kann. Es enthält die DIV-Elemente `quotation` für das Zitat und `source` für Autor und Quelle. Im folgenden Beispiel wird die Standarddekoration des Links (blau und unterstrichen) entfernt und das Zitat in Schwarz dargestellt. Die Quelle (ob mit oder ohne Link) wird dann in Grau angezeigt. Insgesamt haben wir einen hellgrauen Hintergrund und einen 1 Pixel abgerundeten Rand:
+Drittens können Sie Cascading Style Sheets (CSS) verwenden. Das DIV-Element der Klasse `quote` umschließt die gesamte Zitatangabe, um beispielsweise einen Rand zu setzen. Es enthält die DIV-Elemente `quotation` für das eigentliche Zitat und `source` für Autor und Quelle. Im folgenden Beispiel wird die Standarddekoration des Links (blau und unterstrichen) entfernt und das Zitat in Schwarz dargestellt. Die Quelle (ob mit oder ohne Link) wird dann in Grau angezeigt. Insgesamt haben wir einen hellgrauen Hintergrund und einen 1 Pixel breiten Rand mit runden Ecken:
 
 ![styling_3](https://github.com/muhme/quote_wordpress/assets/25269712/7d694cd3-035a-4e9c-b432-a23c6bedbf7a)
 
