@@ -86,10 +86,6 @@ Error fetching quote
 
 </details>
 
-
-
-
-
 <details>
   <summary>404 – No quote found for given parameters</summary>
 
