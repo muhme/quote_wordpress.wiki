@@ -26,7 +26,7 @@ You can configure the selection of quotes according to language, category, autho
 
 ## Styling
 
-You can design the quote in many different ways. Firstly, you can use the standard functions of the block editor for style such as colour, typography and dimensions. The following example uses the background colour RGB AAFF0033 and inner spacing 1:
+You can design the quote in many different ways. Firstly, you can use the standard functions of the block editor for style such as colour, typography and dimensions. The following example uses the background colour RGB `AAFF0033` and inner spacing `1`:
 
 ![styling_1](https://github.com/muhme/quote_wordpress/assets/25269712/58f5d31d-1c3a-49ec-b763-fc4708c77f0d)
 
