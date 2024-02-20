@@ -66,3 +66,47 @@ Das Joomla-Modul ruft alle Daten von [api.zitat-service.de](https://api.zitat-se
 Das Abrufen der Zitate in einer WordPress-Website erfolgt durch PHP-Code, der auf dem WordPress-Server läuft. Dies bedeutet, dass der Prozess des Abrufens von Zitaten keine Verfolgung oder Aufzeichnung von benutzerspezifischen Daten im Frontend beinhaltet. Stattdessen findet er innerhalb der Serverumgebung statt, was die Privatsphäre der Benutzer schützt und die Einhaltung von Richtlinien gewährleistet, die das Verfolgen von Benutzern ohne deren Zustimmung verbieten.
 
 Die angezeigten Zitate, zusammen mit ihren jeweiligen Autoren und Quellen, sind mit externen Websites wie zitat-service.de und Wikipedia verlinkt, um den Benutzern zusätzlichen Kontext und Informationen zu bieten. Alle externen Links werden nur nach manueller Überprüfung durch das Admin-Team von zitat-service.de aktiviert, um Missbrauch bei verlinkten Inhalten zu vermeiden.
+
+## Fehler Situationen
+
+<details>
+  <summary>Error fetching quote</summary>
+
+***
+
+Wenn das Abrufen des Zitats von [api-zitat-service.de](https://api-zitat-service.de) auf ein Problem hat, wird dieser Fehler angezeigt. Zum Beispiel in der [playground.wordpress.net](https://playground.wordpress.net) Umgebung, wo der PHP-Server-Backend keine Netzwerkverbindungen unterstützt:
+
+``` 
+Error fetching quote
+```
+
+:point_right: Überprüfen Sie die Netzwerkverbindung auf der Serverseite.
+
+***
+
+</details>
+
+<details>
+  <summary>404 – No quote found for given parameters</summary>
+
+***
+
+Die Parameter werden UND-verknüpft. Wenn Ihre Kombination zu keinem Zitat führt, gibt es einen Fehler.
+
+Die Parameter werden so kombiniert, dass alle Bedingungen erfüllt sein müssen. Wenn Ihre Kombination von Parametern keine Zitate findet, wird dieser Fehler angezeigt. Zum Beispiel gibt es keine Zitate von Douglas Adams in der Kategorie Landwirtschaft:
+
+``` 
+Error: 404 – No quote found for given parameters: categoryId=151 (Agriculture), authorId=345 (Douglas Adams).
+```
+
+
+:point_right: Wählen Sie Asterix `*` für `Kategorie`, um Zitate von Douglas Adams anzuzeigen.
+
+***
+
+</details>
+
+## Tickets
+
+Gibt es einen Bug oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub [Issue](https://github.com/muhme/quote_wordpress/issues). 👍
+
