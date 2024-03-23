@@ -12,7 +12,7 @@ The review of the plugin has not yet been completed and it is therefore not yet 
 * Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
 * Install and activate the plugin `Zitat-Service Random Quote`
 
-![plugin_en](https://github.com/muhme/quote_wordpress/assets/25269712/d287c0e6-fdc4-4e3e-9de0-c55817b76da8)
+![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/2dddf7b1-ccab-4086-a508-fdf5306ec526)
 
 ## Usage
 
