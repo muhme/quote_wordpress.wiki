@@ -1,6 +1,6 @@
 # Zitat-Service WordPress Plugin 🇬🇧
 
-The WordPress plugin `Zitat-Service Random Quote` displays a random quote from the collection of the user community [zitat-service.de](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertising.
+The WordPress plugin `Random Quote from Zitat-Service` displays a random quote from the collection of the user community [zitat-service.de](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertising.
 
 > [!NOTE]
 > There is a WordPress 6.4 demo site using the plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/index.php)
@@ -10,7 +10,7 @@ The WordPress plugin `Zitat-Service Random Quote` displays a random quote from t
 The review of the plugin has not yet been completed and it is therefore not yet available in the WordPress Plugin Directory, but you can download and install it from file:
 * Download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip
 * Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
-* Install and activate the plugin `Zitat-Service Random Quote`
+* Install and activate the plugin `Random Quote from Zitat-Service`
 
 ![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/2dddf7b1-ccab-4086-a508-fdf5306ec526)
 
@@ -74,7 +74,7 @@ The quotes displayed, along with their respective authors and sources, are linke
 
 ***
 
-If fetching the quote from [api-zitat-service.de](https://api-zitat-service.de) has a problem, this error is displayed. By example in [playground.wordpress.net](https://playground.wordpress.net) environment where the PHP server backend does not support network connections:
+If fetching the quote from [api.zitat-service.de](https://api.zitat-service.de) has a problem, this error is displayed. By example in [playground.wordpress.net](https://playground.wordpress.net) environment where the PHP server backend does not support network connections:
 
 ``` 
 Error fetching quote
