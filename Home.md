@@ -105,6 +105,58 @@ Error: 404 – No quote found for given parameters: categoryId=151 (Agriculture)
 
 </details>
 
+<details>
+  <summary>... (No quote is present)</summary>
+
+***
+
+There is a placeholder `...`, in case of trouble the three dots are not replaced by the random quote:
+
+``` 
+...
+```
+
+:point_right: Check browsers developer console for the `api.zitat-service.de` network request and enable JavaScript debugging.
+
+***
+
+</details>
+
+<details>
+  <summary>This block has encountered an error and cannot be previewed.</summary>
+
+***
+
+Is there are problems with the block in the backends block editor, the random quote block shows:
+
+``` 
+This block has encountered an error and cannot be previewed.
+```
+
+:point_right: Delete and recreate the block. Or check block source code with `Code Editor` mode instead of the standard `Visual Editor` mode.
+Or enable JavaScript debugging.
+
+***
+
+</details>
+
+<details>
+  <summary>Enable JavaScript debugging</summary>
+
+***
+
+In the browsers JavaScript console run the following command:
+
+``` 
+> localStorage.setItem('debugMode', 'true');
+```
+
+:point_right: Within the JavaScript console you can now check `console.log` and `console.error` messages from `Random Quote from Zitat-Service` plugin.
+
+***
+
+</details>
+
 ## Tickets
 
 Is there a bug or is an improvement needed? Please create a GitHub [Issue](https://github.com/muhme/quote_wordpress/issues). 👍
