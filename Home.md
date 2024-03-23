@@ -153,6 +153,12 @@ In the browsers JavaScript console run the following command:
 
 :point_right: Within the JavaScript console you can now check `console.log` and `console.error` messages from `Random Quote from Zitat-Service` plugin.
 
+You can deactivate the console messages again in the JavaScript console with:
+
+``` 
+> localStorage.removeItem('debugMode');
+```
+
 ***
 
 </details>
