@@ -1,6 +1,6 @@
 # Zitat-Service WordPress Plugin 🇩🇪
 
-Das WordPress Plugin `Zitat-Service Random Quote` zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [zitat-service.de](https://www.zitat-service.de/de/). Die Auswahl der Zitate kann eingeschränkt werden auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder auf die selbst eingestellten Zitate. Wir sind seit 2007 kosten- und werbefrei online.
+Das WordPress Plugin `Zufallszitat von Zitat-Service` zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [zitat-service.de](https://www.zitat-service.de/de/). Die Auswahl der Zitate kann eingeschränkt werden auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder auf die selbst eingestellten Zitate. Wir sind seit 2007 kosten- und werbefrei online.
 
 > [!NOTE]
 > Es gibt eine WordPress 6.4 Demo-Seite mit dem Plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/de/)
@@ -8,11 +8,11 @@ Das WordPress Plugin `Zitat-Service Random Quote` zeigt ein zufälliges Zitat au
 ## Installation
 
 Die Überprüfung des Plugins ist noch nicht abgeschlossen und es ist daher noch nicht im WordPress Plugin-Verzeichnis verfügbar, aber Sie können es als Datei herunterladen und installieren:
-* Laden Sie die Plugin-Zip-Datei von https://github.com/muhme/quote_wordpress/releases/download/1.3.0/zitat-service-random-quote.zip herunter
+* Laden Sie die Plugin-Zip-Datei von https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip herunter
 * Laden Sie die Plugin-Zip-Datei über das WordPress-Backend hoch | `Neues Plugins hinzufügen` | `Plugin hochladen`
-* Installieren und aktivieren Sie das Plugin `Zitat-Service Random Quote`
+* Installieren und aktivieren Sie das Plugin `Zufallszitat von Zitat-Service`
 
-![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/885843d6-93de-4852-b824-efab321a601a)
+![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/487cfeb6-8993-4d10-8710-78d0e7116d1a)
 
 ## Nutzung
 
@@ -74,7 +74,7 @@ Die angezeigten Zitate, zusammen mit ihren jeweiligen Autoren und Quellen, sind 
 
 ***
 
-Wenn das Abrufen des Zitats von [api-zitat-service.de](https://api-zitat-service.de) ein Problem hat, wird dieser Fehler angezeigt. Zum Beispiel in der [playground.wordpress.net](https://playground.wordpress.net) Umgebung, wo der PHP-Server-Backend keine Netzwerkverbindungen unterstützt:
+Wenn das Abrufen des Zitats von [api.zitat-service.de](https://api.zitat-service.de) ein Problem hat, wird dieser Fehler angezeigt. Zum Beispiel in der [playground.wordpress.net](https://playground.wordpress.net) Umgebung, wo der PHP-Server-Backend keine Netzwerkverbindungen unterstützt:
 
 ``` 
 Error fetching quote
@@ -100,6 +100,64 @@ Error: 404 – No quote found for given parameters: categoryId=151 (Agriculture)
 ```
 
 :point_right: Wählen Sie Asterix `*` für `Kategorie`, um Zitate von Douglas Adams anzuzeigen.
+
+***
+
+</details>
+
+<details>
+  <summary>... (Es wird kein Zitat angezeigt)</summary>
+
+***
+
+Der Platzhalter `...` mit den drei Punkten wird bei einem Problem nicht durch ein Zitat ersetzt:
+
+``` 
+...
+```
+
+:point_right: In der Entwickler Console des Browsers die `api.zitat-service.de` Netzwerk-Anfragen prüfen und das JavaScript Debugging einschalten.
+
+***
+
+</details>
+
+<details>
+  <summary>This block has encountered an error and cannot be previewed.</summary>
+
+***
+
+Wenn es Probleme mit dem Block im Backend des Block-Editors gibt, dann zeigt der Block `Zufalls-Zitat`:
+
+``` 
+This block has encountered an error and cannot be previewed.
+```
+
+:point_right: Den Block löschen und neu anlegen. Oder den Quellcode im `Code-Editor` prüfen (an Stelle des `Visueller Editro`).
+Oder JavaScript Debugging einschalten.
+
+***
+
+</details>
+
+<details>
+  <summary>JavaScript Debugging einschalten</summary>
+
+***
+
+In der JavaScript Console des Browsers das folgende Kommando ausführen:
+
+``` 
+> localStorage.setItem('debugMode', 'true');
+```
+
+:point_right: In der JavaScript Console können nun die `console.log` and `console.error` Ausgaben des `Zufallszitat von Zitat-Service` Plugins geprüft werden.
+
+Die Ausgabe der JavaScript Console können wieder deaktiviert werden mit:
+
+``` 
+> localStorage.removeItem('debugMode');
+```
 
 ***
 
