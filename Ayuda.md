@@ -1,6 +1,6 @@
 # Zitat-Service WordPress Plugin 🇪🇸
 
-El plugin de WordPress `Zitat-Service Random Quote` muestra una cita aleatoria de la colección de la comunidad de usuarios [zitat-service.de](https://www.zitat-service.de/es/). La selección de citas puede limitarse a uno de los cinco idiomas, uno de los más de 500 autores, una de las más de 500 categorías, o las citas establecidas por los propios usuarios. Estamos en línea desde 2007, de forma gratuita y sin publicidad.
+El plugin de WordPress `Cita al azar de Zitat-Service` muestra una cita aleatoria de la colección de la comunidad de usuarios [zitat-service.de](https://www.zitat-service.de/es/). La selección de citas puede limitarse a uno de los cinco idiomas, uno de los más de 500 autores, una de las más de 500 categorías, o las citas establecidas por los propios usuarios. Estamos en línea desde 2007, de forma gratuita y sin publicidad.
 
 > [!NOTE]
 > Existe un sitio demo WordPress 6.4 para el plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/es/)
@@ -8,11 +8,11 @@ El plugin de WordPress `Zitat-Service Random Quote` muestra una cita aleatoria d
 ## Instalación
 
 La revisión del complemento aún no se ha completado y por lo tanto todavía no está disponible en el Directorio de Complementos de WordPress, pero puede descargarlo e instalarlo desde el archivo:
-* Descargue el archivo zip del complemento desde https://github.com/muhme/quote_wordpress/releases/download/1.3.0/zitat-service-random-quote.zip
+* Descargue el archivo zip del complemento desde https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip
 * Suba el archivo zip del complemento usando el backend de WordPress | `Agregar complementos` | `Subir complemento`
-* Instale y active el complemento `Zitat-Service Random Quote`
+* Instale y active el complemento `Cita al azar de Zitat-Service`
 
-![output](https://github.com/muhme/quote_wordpress/assets/25269712/709be2ba-50b0-4835-9d8c-01c47ad0c36b)
+![plugin_es](https://github.com/muhme/quote_wordpress/assets/25269712/3beb6cf2-957e-455f-b2ab-992845d1b484)
 
 ## Utilización
 
@@ -74,7 +74,7 @@ Las citas mostradas, junto con sus respectivos autores y fuentes, están vincula
 
 ***
 
-Si hay un problema al obtener la cita de [api-zitat-service.de](https://api-zitat-service.de), se muestra este error. Por ejemplo, en el entorno de [playground.wordpress.net](https://playground.wordpress.net) donde el backend del servidor PHP no admite conexiones de red:
+Si hay un problema al obtener la cita de [api.zitat-service.de](https://api.zitat-service.de), se muestra este error. Por ejemplo, en el entorno de [playground.wordpress.net](https://playground.wordpress.net) donde el backend del servidor PHP no admite conexiones de red:
 
 ```
 Error fetching quote
@@ -103,6 +103,64 @@ Error: 404 – No quote found for given parameters: categoryId=151 (Agricultura)
 
 ***
 
+</details>
+
+
+<details>
+  <summary>... (No hay cita presente)</summary>
+
+***
+
+
+Hay un marcador de posición `...`, en caso de problemas los tres puntos no son reemplazados por la cita aleatoria:
+
+``` 
+...
+```
+
+:point_right: Revisa la consola de desarrollador del navegador para la solicitud de red `api.zitat-service.de` y activa la depuración de JavaScript.
+
+***
+
+</details>
+
+<details>
+  <summary>This block has encountered an error and cannot be previewed.</summary>
+
+***
+
+Si hay problemas con el bloque en el editor de bloques del backend, el bloque de cita aleatoria muestra:
+
+``` 
+This block has encountered an error and cannot be previewed.
+```
+
+:point_right: Elimina y recrea el bloque. O revisa el código fuente del bloque con el modo `Editor de Código` en lugar del modo estándar `Editor visual`. O activa la depuración de JavaScript.
+
+***
+
+</details>
+
+<details>
+  <summary>Activa la depuración de JavaScript</summary>
+
+***
+
+En la consola de JavaScript del navegador, ejecuta el siguiente comando:
+
+``` 
+> localStorage.setItem('debugMode', 'true');
+```
+
+:point_right: Dentro de la consola de JavaScript, ahora puedes verificar los mensajes `console.log` y `console.error` del complemento `Cita al azar de Zitat-Service`.
+
+Puedes desactivar los mensajes de la consola nuevamente en la consola de JavaScript con:
+
+``` 
+> localStorage.removeItem('debugMode');
+```
+
+***
 </details>
 
 ## Tickets
