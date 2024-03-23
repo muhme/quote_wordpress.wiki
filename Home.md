@@ -8,7 +8,7 @@ The WordPress plugin `Zitat-Service Random Quote` displays a random quote from t
 ## Installation
 
 The review of the plugin has not yet been completed and it is therefore not yet available in the WordPress Plugin Directory, but you can download and install it from file:
-* Download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.3.0/zitat-service-random-quote.zip
+* Download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip
 * Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
 * Install and activate the plugin `Zitat-Service Random Quote`
 
