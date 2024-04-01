@@ -7,10 +7,11 @@ The WordPress plugin `Random Quote from Zitat-Service` displays a random quote f
 
 ## Installation
 
-The review of the plugin has not yet been completed and it is therefore not yet available in the WordPress Plugin Directory, but you can download and install it from file:
-* Download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip
-* Upload the plugin zip file by using WordPress backend | `Add Plugins` | `Upload Plugin`
-* Install and activate the plugin `Random Quote from Zitat-Service`
+You can install the `Random Quote from Zitat-Service` plugin directly from WordPress Plugin Directory or by manually uploading the plugin's zip file. First click `Add New Plugin` in WordPress backend and then:
+* Search for `random-quote-zitat-service` and click `Install Now` (recommended)
+* Or download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip and upload the plugin zip file by using `Upload Plugin`
+
+Afterwards activate the plugin:
 
 ![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/2dddf7b1-ccab-4086-a508-fdf5306ec526)
 
