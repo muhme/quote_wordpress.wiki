@@ -7,10 +7,12 @@ Das WordPress Plugin `Zufallszitat von Zitat-Service` zeigt ein zufälliges Zita
 
 ## Installation
 
-Die Überprüfung des Plugins ist noch nicht abgeschlossen und es ist daher noch nicht im WordPress Plugin-Verzeichnis verfügbar, aber Sie können es als Datei herunterladen und installieren:
-* Laden Sie die Plugin-Zip-Datei von https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip herunter
-* Laden Sie die Plugin-Zip-Datei über das WordPress-Backend hoch | `Neues Plugins hinzufügen` | `Plugin hochladen`
-* Installieren und aktivieren Sie das Plugin `Zufallszitat von Zitat-Service`
+Das Plugin `Random Quote from Zitat-Service` kann direkt aus dem WordPress Plugin Directory installiert werden oder als Zip-Datei manuell hochgeladen werden. Im WordPress-Backend auf `Neues Plugin hinzufügen` klicken und dann:
+* Nach `random-quote-zitat-service` suchen und `Jetzt installieren` klicken (empfohlen)
+* Oder die Plugin-Zip-Datei https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip benutzen
+
+Aktivieren Sie anschließend das Plugin:
+
 
 ![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/487cfeb6-8993-4d10-8710-78d0e7116d1a)
 
