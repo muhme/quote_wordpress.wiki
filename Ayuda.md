@@ -3,13 +3,13 @@
 El plugin de WordPress `Cita al azar de Zitat-Service` muestra una cita aleatoria de la colección de la comunidad de usuarios [zitat-service.de](https://www.zitat-service.de/es/). La selección de citas puede limitarse a uno de los cinco idiomas, uno de los más de 500 autores, una de las más de 500 categorías, o las citas establecidas por los propios usuarios. Estamos en línea desde 2007, de forma gratuita y sin publicidad.
 
 > [!NOTE]
-> Existe un sitio demo WordPress 6.4 para el plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/es/)
+> Existe un sitio demo WordPress para el plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/es/)
 
 ## Instalación
 
 Puedes instalar el plugin `Cita al azar de Zitat-Service` directamente desde el Directorio de Plugins de WordPress o subiendo manualmente el archivo zip del plugin. Primero haz clic en `Añadir nuevo plugin` en el backend de WordPress y luego:
 * Busca `random-quote-zitat-service` y haz clic en `Instalar ahora` (recomendado)
-* O descarga el archivo zip del plugin desde https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip y sube el archivo zip del plugin utilizando `Subir plugin`
+* O descarga el archivo zip del plugin desde https://github.com/muhme/quote_wordpress/releases/latest/download/random-quote-zitat-service.zip y sube el archivo zip del plugin utilizando `Subir plugin`
 
 Después activa el plugin:
 
