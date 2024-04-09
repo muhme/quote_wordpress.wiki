@@ -3,13 +3,13 @@
 The WordPress plugin `Random Quote from Zitat-Service` displays a random quote from the collection of the user community [zitat-service.de](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertising.
 
 > [!NOTE]
-> There is a WordPress 6.4 demo site using the plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/index.php)
+> There is a WordPress demo site using the plugin: [wp-demo.zitat-service.de](https://wp-demo.zitat-service.de/index.php)
 
 ## Installation
 
 You can install the `Random Quote from Zitat-Service` plugin directly from WordPress Plugin Directory or by manually uploading the plugin's zip file. First click `Add New Plugin` in WordPress backend and then:
 * Search for `random-quote-zitat-service` and click `Install Now` (recommended)
-* Or download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/download/1.4.0/random-quote-zitat-service.zip and upload the plugin zip file by using `Upload Plugin`
+* Or download the plugin zip file from https://github.com/muhme/quote_wordpress/releases/latest/download/random-quote-zitat-service.zip and upload the plugin zip file by using `Upload Plugin`
 
 Afterwards activate the plugin:
 
