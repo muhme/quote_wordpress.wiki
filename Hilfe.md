@@ -20,11 +20,12 @@ Aktivieren Sie anschließend das Plugin:
 
 Sie können ein zufälliges Zitat in einen Beitrag, eine Seite oder Ihre anderen Website-Elemente einfügen, indem Sie den Block `Zufalls-Zitat` verwenden:
 
-<img width="500" alt="add_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/af7e7c80-591e-4647-9959-3e0727f1a8be">
+<img width="457" alt="add_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/19a476bf-bc76-41c9-9595-e1af21ef9cbb">
 
 Sie können die Auswahl der Zitate nach Sprache, Kategorie, Autor des Zitats sowie nach dem Benutzer, der das Zitat eingegeben hat, konfigurieren. Ein Sternchen `*` repräsentiert alle verfügbaren Optionen. Bei der Sprachauswahl ist auch die Option `Frontend` möglich, wodurch die Spracheinstellung des WordPress-Benutzers übernommen wird. Sollte die Benutzersprache nicht unterstützt werden, wird automatisch auf Englisch umgestellt. Im folgenden Beispiel werden Zitate aus der Kategorie Blumen in deutscher Sprache ausgewählt:
+![305968529-7c87f285-0f4f-4d51-b361-f7e6ebdb0d3f]()
 
-<img width="750" alt="select_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/7c87f285-0f4f-4d51-b361-f7e6ebdb0d3f">
+<img width="750" alt="select_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/3f486356-0fae-41ec-8014-4ac7a98dd817">
 
 ## Design
 
