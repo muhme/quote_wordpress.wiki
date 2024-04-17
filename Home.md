@@ -19,11 +19,11 @@ Afterwards activate the plugin:
 
 You can insert a random quote into a post, page or other elements of your website, such as the footer, by adding a `Random Quote` block:
 
-![add_en](https://github.com/muhme/quote_wordpress/assets/25269712/fcc9f8db-00f0-47b3-bcc8-9cc859844f70)
+![en1](https://github.com/muhme/quote_wordpress/assets/25269712/6dde4c13-1c6f-4c26-b627-c887f39a0a97)
 
 You can configure the selection of quotes according to language, category, author of the quote and user who entered the quote. An asterisk `*` is available for all selections, which means that everything is used. For the languages you can also choose `Fontend`, this means the language is taken from user frontend. If the language is not supported is falls back to English. The following sample shows quotes from the categoy `Dance` in the English language.
 
-<img width="750" alt="select_de" src="https://github.com/muhme/quote_wordpress/assets/25269712/889a5392-cd81-4d6b-9854-0d304085b735">
+![en2](https://github.com/muhme/quote_wordpress/assets/25269712/580b5589-6d7f-43e8-8293-b1bbc0619968)
 
 ## Styling
 
