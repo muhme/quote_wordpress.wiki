@@ -15,6 +15,9 @@ Afterwards activate the plugin:
 
 ![plugin](https://github.com/muhme/quote_wordpress/assets/25269712/2dddf7b1-ccab-4086-a508-fdf5306ec526)
 
+> [!NOTE]
+> If the Firefox browser is used for the configuration under Microsoft Windows, the UTF-8 country flags are also displayed in the language selection.
+
 ## Usage
 
 You can insert a random quote into a post, page or other elements of your website, such as the footer, by adding a `Random Quote` block:
