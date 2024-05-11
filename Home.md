@@ -1,4 +1,4 @@
-# Zitat-Service WordPress Plugin 🇬🇧
+# Zitat-Service WordPress Plugin <img src="https://github.com/muhme/quote_wordpress/blob/main/assets/gb.svg" width="40" alt="Flag of the United Kingdom">
 
 The WordPress plugin `Random Quote from Zitat-Service` displays a random quote from the collection of the user community [zitat-service.de](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertising.
 
