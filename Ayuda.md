@@ -15,6 +15,9 @@ Después activa el plugin:
 
 ![plugin_es](https://github.com/muhme/quote_wordpress/assets/25269712/3beb6cf2-957e-455f-b2ab-992845d1b484)
 
+> [!NOTE]
+> Si se utiliza el navegador Firefox para la configuración en Microsoft Windows, las banderas de país UTF-8 también se muestran en la selección de idioma.
+
 ## Utilización
 
 Puede añadir una cita aleatoria en una entrada, página u otros elementos de su sitio web utilizando el bloque `Cita Aleatoria`:
