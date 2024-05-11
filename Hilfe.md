@@ -16,6 +16,8 @@ Aktivieren Sie anschließend das Plugin:
 
 ![plugin_de](https://github.com/muhme/quote_wordpress/assets/25269712/487cfeb6-8993-4d10-8710-78d0e7116d1a)
 
+Wird für die Konfiguration unter Microsoft Windows der Firefox-Browser verwendet, werden in der Sprachauswahl auch die UTF-8 Länderflaggen angezeigt.
+
 ## Nutzung
 
 Sie können ein zufälliges Zitat in einen Beitrag, eine Seite oder Ihre anderen Website-Elemente einfügen, indem Sie den Block `Zufalls-Zitat` verwenden:
