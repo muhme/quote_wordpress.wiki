@@ -1,4 +1,4 @@
-# Zitat-Service WordPress Plugin 🇩🇪
+# Zitat-Service WordPress Plugin <img src="https://github.com/muhme/quote_wordpress/blob/main/assets/de.svg" width="40" alt="Deutsche Fahne">
 
 Das WordPress Plugin `Zufallszitat von Zitat-Service` zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [zitat-service.de](https://www.zitat-service.de/de/). Die Auswahl der Zitate kann eingeschränkt werden auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder auf die selbst eingestellten Zitate. Wir sind seit 2007 kosten- und werbefrei online.
 
